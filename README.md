@@ -3,7 +3,7 @@
 A medical chatbot that suggests possible medical advice (or responses) based on user-provided symptoms
 ## About
 
-Medico Chatbot is a Python-based chatbot application designed to take symptoms from users and provide possible responses or suggestions. It’s meant to assist as a first step in understanding health concerns, not to replace professional medical advice.
+A Medico Chatbot is an AI-powered conversational assistant designed to support patients, healthcare providers, and caregivers by offering instant, reliable, and accessible medical-related interactions. It uses natural language processing (NLP) and machine learning to simulate human-like conversations, helping users with healthcare queries, symptom checks, appointment scheduling, and more.
 
 ---
 
