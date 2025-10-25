@@ -1,5 +1,5 @@
 import streamlit as st
-from langchain_core.prompts import PromptTemplate
+from langchain.prompts import PromptTemplate
 from langchain_community.llms import Ollama
 
 # Ensure user is logged in
